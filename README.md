@@ -52,7 +52,3 @@ flowchart LR
 - **Fase 3 — CRM y tools:** verificación de identidad, registro de promesas y planes, escalamiento a una persona con resumen del caso, opt-out y cierre con CSAT.
 - **Fase 4 — Logging y failover:** guardar cada llamada con su transcript y pasar a Groq en la llamada siguiente si Gemini agota su cuota.
 - **Fase 5 — Dashboard:** Next.js en Vercel con contención, tasa de éxito, CSAT, duración y tickets abiertos.
-
----
-
-Desarrollado con asistencia de Claude Code
